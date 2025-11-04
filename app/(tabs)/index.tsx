@@ -6,6 +6,7 @@ import ParallaxScrollView from '@/components/parallax-scroll-view';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Link } from 'expo-router';
+import { ThemedMotiView } from '@/components/themed-moti-view';
 
 export default function HomeScreen() {
   return (
@@ -17,6 +18,9 @@ export default function HomeScreen() {
           style={styles.reactLogo}
         />
       }>
+      <ThemedMotiView>
+        <ThemedText type="title">MotiView in Blue!</ThemedText>
+      </ThemedMotiView>
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Welcome!</ThemedText>
         <HelloWave />
